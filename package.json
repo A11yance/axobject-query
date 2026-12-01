@@ -2,6 +2,7 @@
   "name": "axobject-query",
   "version": "4.1.0",
   "description": "Programmatic access to information about the AXObject Model",
+  "sideEffects": false,
   "main": "lib/index.js",
   "files": [
     "lib"
